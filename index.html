@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inggrit Tri Fadila — Mahasiswa Kewirausahaan & Kreator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF6F0',
+            sand: '#F3ECE2',
+            terracotta: '#B55B3D',
+            'terracotta-dark': '#96462B',
+            clay: '#E7D7C7',
+            sage: '#78846D',
+            charcoal: '#2D241E',
+            muted: '#6E6159',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF6F0;
+      color: #2D241E;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .hero-arch-frame {
+      border-radius: 260px 260px 20px 20px;
+    }
+    .hero-arch-img {
+      border-radius: 245px 245px 14px 14px;
+    }
+    .card-soft {
+      background: #FFFDF9;
+      border: 1px solid #EFE5D8;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-soft:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px -10px rgba(181, 91, 61, 0.14);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-clay/60">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between">
+      <a href="#home" class="group">
+        <span class="font-serif-display text-2xl sm:text-[1.7rem] font-bold text-charcoal tracking-tight block leading-none">
+          Inggrit Tri Fadila
+        </span>
+        <span class="text-[9px] uppercase tracking-[0.22em] text-muted font-semibold block mt-0.5">
+          Mataram • Kewirausahaan
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs sm:text-sm font-medium text-charcoal/85">
+        <a href="#home" class="hover:text-terracotta transition">Beranda</a>
+        <a href="#about" class="hover:text-terracotta transition">Tentang</a>
+        <a href="#hobbies" class="hover:text-terracotta transition">Hobi & Minat</a>
+        <a href="#journey" class="hover:text-terracotta transition">Pendidikan</a>
+        <a href="#contact" class="hover:text-terracotta transition">Kontak</a>
+      </nav>
+
+      <a href="https://wa.me/6287865791478?text=Halo%20Inggrit,%20saya%20melihat%20profil%20web%20kamu!" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracotta-dark text-white text-xs font-semibold px-4 py-2 rounded-full shadow-sm transition">
+        <span>Hubungi Saya</span>
+        <span class="text-xs leading-none">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative pt-10 pb-14 lg:py-16 overflow-x-clip">
+    <!-- Dekorasi Daun Kiri Atas -->
+    <svg class="pointer-events-none hidden lg:block absolute -left-8 top-4 w-36 h-56 text-sage/20" viewBox="0 0 200 300" fill="none">
+      <path d="M20 280C45 200 60 120 130 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M62 175C25 165 10 135 20 110C48 115 65 142 62 175Z" fill="currentColor"/>
+      <path d="M84 125C45 110 35 78 48 55C75 64 90 92 84 125Z" fill="currentColor"/>
+      <path d="M74 155C110 148 135 168 138 192C110 194 84 180 74 155Z" fill="currentColor"/>
+    </svg>
+
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+      
+      <!-- Kolom Teks Kiri -->
+      <div class="lg:col-span-6 space-y-5">
+        <div class="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] uppercase text-terracotta">
+          <span>🌿 HALO, SAYA INGGRIT • FADILA • DILA</span>
+        </div>
+
+        <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold leading-[1.1] text-charcoal">
+          Mahasiswa Kewirausahaan yang tumbuh dengan <span class="italic font-normal text-terracotta">kreativitas & semangat.</span>
+        </h1>
+
+        <p class="text-muted text-xs sm:text-sm leading-relaxed max-w-md">
+          Berasal dari <strong class="text-charcoal font-semibold">Mataram, Nusa Tenggara Barat</strong>. Saat ini menempuh semester 5 Jurusan Kewirausahaan, Fakultas Ekonomi dan Bisnis Islam, <strong class="text-charcoal font-semibold">Universitas Islam Negeri Mataram</strong>. Aktif berorganisasi, bekerja mandiri, dan gemar mengeksplorasi hal-hal baru.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#about" class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracotta-dark text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm transition">
+            <span>Kenali Lebih Dekat</span>
+          </a>
+          <a href="#journey" class="inline-flex items-center gap-2 bg-white hover:bg-sand text-charcoal border border-clay text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full transition">
+            <span>Riwayat & Aktivitas</span>
+          </a>
+        </div>
+
+        <!-- 3 Chip Info Singkat -->
+        <div class="pt-3 flex flex-wrap gap-2.5 text-[11px] text-muted">
+          <span class="inline-flex items-center gap-1.5 bg-white border border-clay/90 px-3 py-1.5 rounded-md font-medium text-charcoal">
+            <span>📅</span> Mataram, 6 Juni 2006
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white border border-clay/90 px-3 py-1.5 rounded-md font-medium text-charcoal">
+            <span>🎓</span> UIN Mataram
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white border border-clay/90 px-3 py-1.5 rounded-md font-medium text-charcoal">
+            <span>✦</span> Semester 5
+          </span>
+        </div>
+      </div>
+
+      <!-- Kolom Foto Profil Kanan -->
+      <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+        <div class="relative w-full max-w-[360px] bg-terracotta hero-arch-frame p-3.5 sm:p-4 shadow-lg">
+          <div class="overflow-hidden hero-arch-img aspect-[3/4.15] bg-sand">
+            <!-- SIMPAN FOTO KAMU DENGAN NAMA "biodata.jpeg" DI FOLDER YANG SAMA DENGAN index.html -->
+            <img src="biodata.jpeg"
+                 alt="Foto Profil Inggrit Tri Fadila"
+                 class="w-full h-full object-cover object-top" />
+          </div>
+
+          <!-- Badge Melingkar Kanan Atas -->
+          <div class="flex absolute -right-4 sm:-right-7 -top-3 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-cream shadow-md border border-clay items-center justify-center p-1.5">
+            <div class="w-full h-full rounded-full border border-dashed border-terracotta/55 flex flex-col items-center justify-center text-center px-1">
+              <span class="text-terracotta text-xs sm:text-sm leading-none">🌿</span>
+              <span class="text-[8px] sm:text-[9px] font-bold uppercase tracking-wider text-charcoal leading-tight mt-1">
+                UIN Mataram<br/>Sem. 5
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section id="about" class="relative py-14 lg
